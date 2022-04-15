@@ -86,3 +86,92 @@
 }
 
 ~~~
+
+# SLIDER TIPO 1
+~~~
+<div class="carousel">
+        <div class="carousel-container" carousel-time="6000">
+            <div class="carousel-item">
+                <img src="imagenes/slider/1.png" alt="Negocio x" class="img-fluid" width="1600" height="1000">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/slider/2.png" alt="Negocio x" class="img-fluid" width="1600" height="1000">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/slider/3.png" alt="Negocio x" class="img-fluid" width="1600" height="1000">
+            </div>
+            <div class="carousel-item">
+                <img src="imagenes/slider/2.png" alt="Negocio x" class="img-fluid" width="1600" height="1000">
+            </div>
+        </div>
+        <div class="carousel-buttons">
+            <span class="carousel-antes"><i class="fas fa-arrow-left"></i></span>
+            <span class="carousel-despues"><i class="fas fa-arrow-right"></i></span>
+        </div>
+        <div class="carousel-indicador">
+        </div>
+    </div>
+~~~
+
+~~~
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+.carousel-container {
+    display: flex;
+    flex-wrap: nowrap;
+    transition: all 2s;
+    animation: transSlider 2s;
+}
+@keyframes transSlider {
+    0% {opacity: 0.1;}
+    100% {opacity: 1;}
+}
+
+.carousel .carousel-indicador {
+    position: absolute;
+    bottom: 0px;
+    right: 50%;
+    transform: translateX(50px);
+}
+.carousel .carousel-indicador .indicador-item {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #00000078;
+    border-radius: 50%;
+    margin: 1em 0.3em;
+    cursor: pointer;
+}
+.carousel .carousel-indicador .indicador-item:hover {
+    background-color: #000000c8;
+}
+.carousel .carousel-indicador .indicador-item.activo {
+    background-color: #000000c8;
+}
+
+.carousel .carousel-buttons {
+    position: absolute;
+    bottom: 50%;
+    transform: translateY(50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.carousel span i {
+    font-size: 20px;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #0000006e;
+    color: #fff;
+    margin: 0px 0.5em;
+}
+~~~
